@@ -1,6 +1,6 @@
 # LST Image Downloader for France
 
-## 🎯 Overview
+## Overview
 
 This project provides a set of Python scripts to automate the download and processing of Land Surface Temperature (LST) satellite images for any city in France.
 
@@ -8,7 +8,7 @@ It is designed to be user-friendly: you only need to configure a few variables (
 
 ---
 
-## ✨ Features
+## Features
 
 * **Automated Downloading**: Fetches satellite imagery using `pystac-client` from a specified date range.
 * **Data Conversion**: Converts raw LST data into Celsius for easier analysis.
@@ -20,7 +20,7 @@ It is designed to be user-friendly: you only need to configure a few variables (
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
 ### 1. Prerequisites
 
